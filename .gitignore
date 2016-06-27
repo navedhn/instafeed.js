@@ -13,3 +13,4 @@ examples/
 
 # Sass Files
 .sass-cache/
+config.bat
